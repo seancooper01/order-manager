@@ -2,18 +2,10 @@
 
 // Step 2 
 let inventory = [
-    sku = "RD1203" , //sku for product
-    itemName = "Radar Detector" , //name of product
-    price = 39.99 , //price of product
-    stock = 100 , //stock number for product 
-
+   {name: "Radar Detector", sku: "RD1200", price: 39.99, stock: 100},
+    {name: "Dashcam", sku: "DC1200", price: 49.99, stock: 100 },
+    {name: "Windshield Shade", sku: "WS1200", price: 29.99, stock: 100},
+    {name: "Car Vacuum", sku: "CV1200", price: 10.99, stock: 100}, 
 ]; 
-console.log(
-`
-Sku: ${sku} | Name: ${itemName} | Price: ${price} | Stock: ${stock}
-`); 
 
-/
-
-
-// Code goes here 
+// Step 3
