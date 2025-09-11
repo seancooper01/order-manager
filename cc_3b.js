@@ -30,4 +30,17 @@ inventory[0].stock = 49;
 console.log('Updated stock number for Radar Detector:' ,inventory[0].stock); // updated stock displayed
 
 // Step 4 
+let orders = [ 
+    {
+        orderID: "001", 
+        items:
+            {sku: inventory[0].sku},
+            {QTY: 3}
+    }   
+        ]
+
+
+
+
+
 
